@@ -1,0 +1,6 @@
+MOD_HUD:onReady(function() 
+    RegisterNetEvent(':Hud::UpdatePlayers')
+    AddEventHandler(':Hud::UpdatePlayers', function(int)
+        MOD_HUD.class:UpdatePlayersConnected(int)
+    end)
+end)
